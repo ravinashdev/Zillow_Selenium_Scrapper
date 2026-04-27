@@ -40,3 +40,6 @@ class SheetyClient:
             "sheet1": row
         }
         return await self._request("POST", endpoint, json=body)
+    # Can be added easily by use case with this architecture
+    # 3. PUT ROWS
+    # 4. DELETE ROWS
