@@ -1,0 +1,8 @@
+[default.ZILLOW]
+BASE_URL = "https://appbrewery.github.io/Zillow-Clone/"
+
+[default.SHEETY]
+BASE_URL = "https://api.sheety.co/"
+PROJECT_ID="604b6b474ec1c7b62b8b6aabba26b981"
+SHEET_NAME="zillowRentals"
+TAB_NAME="sheet1"
